@@ -27,7 +27,9 @@ export const TokenMetadataPanel: React.FC<{
                     <span className={styles.key}>{attr.trait_type}</span>
                   )}
                   {attr.value && (
-                    <span className={styles.value}>{attr.value}</span>
+                    <span title={attr.value} className={`${styles.value} ${styles.title}`}>
+                      {attr.value}
+                    </span>
                   )}
                 </div>
               </li>

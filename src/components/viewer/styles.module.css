@@ -177,6 +177,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 6px;
+  min-width: 0;
 }
 
 .key {
@@ -185,12 +186,20 @@
   font-weight: var(--text-font-weight);
   white-space: nowrap;
   text-transform: capitalize;
+  flex-shrink: 0;
 }
 
 .value {
   font-size: var(--small-font-size);
   color: var(--primary-color);
   font-weight: var(--title-font-weight);
+}
+
+.title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 @media (max-width: 767px) {
