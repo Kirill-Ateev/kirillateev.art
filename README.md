@@ -6,7 +6,7 @@ Personal landing page of contemporary artist **Kirill Ateev** (Кирилл Ат
 
 ## Overview
 
-Multilingual (EN / RU) static site built with Next.js and deployed to GitHub Pages. Features 10 active NFT collections with on-chain SVG viewers, philosophical articles, and community links.
+Multilingual (EN / RU) static site built with Next.js and deployed to GitHub Pages. Features 11 active NFT collections with on-chain SVG viewers, philosophical articles, and community links.
 
 ## Tech Stack
 

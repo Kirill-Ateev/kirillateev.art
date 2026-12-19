@@ -52,6 +52,7 @@ msgid "4 works"
 msgstr "4 件作品"
 
 #: src/components/collections/CollectionCity.tsx:37
+#: src/components/collections/CollectionDirectory.tsx:48
 #: src/components/collections/CollectionFolds.tsx:49
 #: src/components/collections/CollectionFrames.tsx:37
 msgid "512 works"
@@ -79,6 +80,10 @@ msgstr "一组动感极简主义风格（kinimalism）的动画矢量图像收�
 #: src/components/collections/CollectionAttentionless.tsx:40
 msgid "A collection of collages of CC0 images in an abstractionist style."
 msgstr "一组抽象主义风格的 CC0 图像拼贴收藏。"
+
+#: src/components/collections/CollectionDirectory.tsx:52
+msgid "A collection of vector images in an abstractionist style."
+msgstr "一组抽象主义风格的矢量图像收藏。"
 
 #: src/components/collections/CollectionSelection.tsx:46
 msgid "A special selection. Individual works, triptychs, and small series curated just for you."
@@ -121,6 +126,10 @@ msgstr "Ethereum - 2025 年 8 月"
 msgid "Ethereum - December 2025"
 msgstr "Ethereum - 2025 年 12 月"
 
+#: src/components/collections/CollectionDirectory.tsx:45
+msgid "Ethereum - December 2026"
+msgstr "Ethereum - 2026 年 12 月"
+
 #: src/components/collections/CollectionFolds.tsx:46
 msgid "Ethereum - January 2026"
 msgstr "Ethereum - 2026 年 1 月"
@@ -146,16 +155,17 @@ msgstr "Ethereum - 2025 年 11 月"
 msgid "Ethereum - September 2025"
 msgstr "Ethereum - 2025 年 9 月"
 
-#: src/app/[lang]/page.tsx:83
-#: src/app/[lang]/selection/page.tsx:90
-#: src/app/[lang]/series/page.tsx:112
+#: src/app/[lang]/page.tsx:84
+#: src/app/[lang]/selection/page.tsx:110
+#: src/app/[lang]/series/page.tsx:114
 msgid "Hi, I'm Kirill Ateev, an artist working with code."
-msgstr "你好，Kirill Ateev，一位用代码创作的艺术工作者。"
+msgstr "你好，我是基里尔·阿特耶夫，一位用代码创作的艺术工作者。"
 
 #: src/components/collections/CollectionBlinds.tsx:47
 #: src/components/collections/CollectionCity.tsx:47
 #: src/components/collections/CollectionCocktailStraws.tsx:47
 #: src/components/collections/CollectionCrosswalk.tsx:46
+#: src/components/collections/CollectionDirectory.tsx:57
 #: src/components/collections/CollectionFolds.tsx:59
 #: src/components/collections/CollectionFrames.tsx:47
 #: src/components/collections/CollectionLanes.tsx:46
@@ -190,21 +200,21 @@ msgstr "Polygon - 2023 年 2 月"
 msgid "Recent Community Work"
 msgstr "近期社区作品"
 
-#: src/app/[lang]/page.tsx:80
-#: src/app/[lang]/selection/page.tsx:87
-#: src/app/[lang]/series/page.tsx:109
+#: src/app/[lang]/page.tsx:81
+#: src/app/[lang]/selection/page.tsx:107
+#: src/app/[lang]/series/page.tsx:111
 msgid "Recent Work"
 msgstr "近期作品"
 
-#: src/app/[lang]/page.tsx:98
-#: src/app/[lang]/selection/page.tsx:105
-#: src/app/[lang]/series/page.tsx:127
+#: src/app/[lang]/page.tsx:99
+#: src/app/[lang]/selection/page.tsx:125
+#: src/app/[lang]/series/page.tsx:129
 msgid "Selection"
 msgstr "精选"
 
-#: src/app/[lang]/page.tsx:92
-#: src/app/[lang]/selection/page.tsx:99
-#: src/app/[lang]/series/page.tsx:121
+#: src/app/[lang]/page.tsx:93
+#: src/app/[lang]/selection/page.tsx:119
+#: src/app/[lang]/series/page.tsx:123
 msgid "Series"
 msgstr "系列"
 
@@ -217,6 +227,7 @@ msgstr "为你准备的一些讯息"
 #: src/components/collections/CollectionCity.tsx:61
 #: src/components/collections/CollectionCocktailStraws.tsx:61
 #: src/components/collections/CollectionCrosswalk.tsx:60
+#: src/components/collections/CollectionDirectory.tsx:71
 #: src/components/collections/CollectionFolds.tsx:73
 #: src/components/collections/CollectionFrames.tsx:61
 #: src/components/collections/CollectionLanes.tsx:60

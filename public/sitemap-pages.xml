@@ -42,6 +42,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kirillateev.art/en/view/directory</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kirillateev.art/en/view/selection</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -129,6 +134,11 @@
   <url>
     <loc>https://kirillateev.art/ru/series</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kirillateev.art/ru/view/directory</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -222,6 +232,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kirillateev.art/zh/view/directory</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kirillateev.art/zh/view/selection</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -312,6 +327,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kirillateev.art/hi/view/directory</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kirillateev.art/hi/view/selection</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -399,6 +419,11 @@
   <url>
     <loc>https://kirillateev.art/es/series</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kirillateev.art/es/view/directory</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>

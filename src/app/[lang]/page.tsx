@@ -3,6 +3,7 @@ import CollectionBlinds from '@/components/collections/CollectionBlinds';
 import CollectionCity from '@/components/collections/CollectionCity';
 import CollectionCocktailStraws from '@/components/collections/CollectionCocktailStraws';
 import CollectionCrosswalk from '@/components/collections/CollectionCrosswalk';
+import CollectionDirectory from '@/components/collections/CollectionDirectory';
 import CollectionFolds from '@/components/collections/CollectionFolds';
 import CollectionFrames from '@/components/collections/CollectionFrames';
 import CollectionWindow from '@/components/collections/CollectionWindow';
@@ -100,9 +101,12 @@ export default withLinguiPage(async function Home(props) {
           </div>
         </section>
 
-        <CollectionFolds priority fetchPriority="high" />
+        <CollectionDirectory priority fetchPriority="high" />
+        <CollectionFolds />
         <CollectionFrames />
-        <CollectionCity />
+        <LazyHydrate placeholderHeight="508px">
+          <CollectionCity />
+        </LazyHydrate>
         <LazyHydrate placeholderHeight="508px">
           <CollectionBlinds />
         </LazyHydrate>

@@ -24,6 +24,34 @@ export type CollectionData = {
 export const DEFAULT_ADDRESS = '0x0000000000000000000000000000000000000001';
 
 export const collectionsData: Record<string, CollectionData> = {
+  directory: {
+    name: 'Directory',
+    network: 'Ethereum',
+    standard: 'ERC-721',
+    contract: '0x02b831b0ce14a5f99b0c349ab560b88403156f3a',
+    minIndex: 1,
+    maxIndex: 512,
+    padded: false,
+    imageExt: 'svg',
+    description:
+      'A collection of vector images in an abstractionist style. Images and metadata stored directly on blockchain (on-chain).',
+    descriptions: {
+      en: 'A collection of vector images in an abstractionist style. Images and metadata stored directly on blockchain (on-chain).',
+      ru: 'Коллекция векторных изображений в стиле абстракционизма. Изображения и метаданные хранятся полностью в блокчейне (on-chain).',
+      zh: '抽象主义风格的矢量图像收藏。图像与元数据直接存储在区块链上（链上）。',
+      hi: 'अमूर्तवादी शैली में वेक्टर छवियों का संग्रह। छवियाँ और मेटाडेटा सीधे ब्लॉकचेन पर (ऑन-चेन) संग्रहीत हैं।',
+      es: 'Una colección de imágenes vectoriales en estilo abstraccionista. Imágenes y metadatos almacenados directamente en la cadena de bloques (on-chain).',
+    },
+    marketplaces: {
+      rarible: {
+        name: 'Rarible',
+        link: 'https://og.rarible.com/collection/0x02b831b0ce14a5f99b0c349ab560b88403156f3a',
+        tokenLink:
+          'https://og.rarible.com/token/0x02b831b0ce14a5f99b0c349ab560b88403156f3a:',
+      },
+    },
+    generatesOnChain: false,
+  },
   selection: {
     name: 'Selection',
     network: 'Ethereum',

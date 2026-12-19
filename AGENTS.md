@@ -7,7 +7,7 @@
 - **Domain:** `kirillateev.art` (CNAME in `public/CNAME`)
 - **GitHub Pages repo:** serves from `./out` directory
 - **Target audience:** art collectors, NFT community, search engines, AI crawlers
-- **Content:** 10 active NFT collections (on-chain SVGs), 3 philosophical articles (messages), community links
+- **Content:** 11 active NFT collections (on-chain SVGs), 3 philosophical articles (messages), community links
 
 ---
 
@@ -94,7 +94,7 @@ yarn extract && yarn compile && yarn build
 │   ├── appRouterI18n.ts        # Server-side i18n catalog preloader
 │   ├── withLingui.tsx          # HOC wrappers: withLinguiPage / withLinguiLayout
 │   ├── components/
-│   │   ├── collections/        # 10 collection cards + styles
+│   │   ├── collections/        # 11 collection cards + styles
 │   │   ├── oldCollections/     # Archived: KindWords, LifeIsAnIllusion
 │   │   ├── viewer/
 │   │   │   ├── ERC721Viewer.tsx   # On-chain NFT viewer (client component, ?item= query)

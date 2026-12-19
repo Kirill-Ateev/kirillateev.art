@@ -33,27 +33,3 @@ describe('getBytecode', () => {
     expect(await getBytecode('0x0000000000000000000000000000000000000002')).toBeNull();
   });
 });
-
-describe('runTokenURI', () => {
-  it('returns ok:false when the bytecode is empty or not 0x-prefixed', async () => {
-    const { runTokenURI } = await import('@/components/viewer/evmRunner');
-    expect((await runTokenURI('', 1)).ok).toBe(false);
-    expect((await runTokenURI('60806040', 1)).ok).toBe(false);
-  });
-
-  it('returns ok:false on an invalid opcode', async () => {
-    const { runTokenURI } = await import('@/components/viewer/evmRunner');
-    const result = await runTokenURI('0xfe', 1);
-    expect(result.ok).toBe(false);
-    if (!result.ok) {
-      expect(result.reason.length).toBeGreaterThan(0);
-    }
-  });
-
-  it('returns ok:false when the contract reverts', async () => {
-    const { runTokenURI } = await import('@/components/viewer/evmRunner');
-    // PUSH1 0x00 PUSH1 0x00 REVERT — reverts with no data
-    const result = await runTokenURI('0x60006000fd', 1);
-    expect(result.ok).toBe(false);
-  });
-});

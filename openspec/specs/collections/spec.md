@@ -12,12 +12,13 @@ per-token SSG route `/[lang]/view/[collection]/[tokenId]`.
 
 ## Architecture
 
-- **10 active collections** defined in `src/constants/collections.ts` as
+- **11 active collections** defined in `src/constants/collections.ts` as
   `collectionsData: Record<string, CollectionData>`.
-- **10 client components** in `src/components/collections/`:
-  `CollectionFolds`, `CollectionFrames`, `CollectionCity`, `CollectionBlinds`,
-  `CollectionCocktailStraws`, `CollectionWindow`, `CollectionCrosswalk`,
-  `CollectionLanes`, `CollectionAttentionless`, `CollectionSelection`.
+- **11 client components** in `src/components/collections/`:
+  `CollectionDirectory`, `CollectionFolds`, `CollectionFrames`, `CollectionCity`,
+  `CollectionBlinds`, `CollectionCocktailStraws`, `CollectionWindow`,
+  `CollectionCrosswalk`, `CollectionLanes`, `CollectionAttentionless`,
+  `CollectionSelection`.
 - All components share one CSS module `src/components/collections/styles.module.css`.
 - Components are composed on `src/app/[lang]/page.tsx` (home) and
   `src/app/[lang]/selection/page.tsx`. Collections below the 3rd position are
@@ -105,11 +106,12 @@ third slot on the home page.
 
 - GIVEN the home page at `/[lang]/`
 - WHEN the page renders
-- THEN `CollectionFolds`, `CollectionFrames`, and `CollectionCity` render
+- THEN `CollectionDirectory`, `CollectionFolds`, and `CollectionFrames` render
   immediately (not wrapped)
-- AND `CollectionBlinds`, `CollectionCocktailStraws`, `CollectionWindow`,
-  `CollectionCrosswalk`, `CollectionLanes`, and `CollectionAttentionless` are
-  each wrapped in `<LazyHydrate placeholderHeight="508px">`
+- AND `CollectionCity`, `CollectionBlinds`, `CollectionCocktailStraws`,
+  `CollectionWindow`, `CollectionCrosswalk`, `CollectionLanes`, and
+  `CollectionAttentionless` are each wrapped in
+  `<LazyHydrate placeholderHeight="508px">`
 
 #### Scenario: Intersection trigger
 

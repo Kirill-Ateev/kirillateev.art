@@ -52,6 +52,7 @@ msgid "4 works"
 msgstr "4 obras"
 
 #: src/components/collections/CollectionCity.tsx:37
+#: src/components/collections/CollectionDirectory.tsx:48
 #: src/components/collections/CollectionFolds.tsx:49
 #: src/components/collections/CollectionFrames.tsx:37
 msgid "512 works"
@@ -79,6 +80,10 @@ msgstr "Una colección de imágenes vectoriales animadas en estilo de minimalism
 #: src/components/collections/CollectionAttentionless.tsx:40
 msgid "A collection of collages of CC0 images in an abstractionist style."
 msgstr "Una colección de collages de imágenes CC0 en estilo abstraccionista."
+
+#: src/components/collections/CollectionDirectory.tsx:52
+msgid "A collection of vector images in an abstractionist style."
+msgstr "Una colección de imágenes vectoriales en estilo abstraccionista."
 
 #: src/components/collections/CollectionSelection.tsx:46
 msgid "A special selection. Individual works, triptychs, and small series curated just for you."
@@ -121,6 +126,10 @@ msgstr "Ethereum - agosto de 2025"
 msgid "Ethereum - December 2025"
 msgstr "Ethereum - diciembre de 2025"
 
+#: src/components/collections/CollectionDirectory.tsx:45
+msgid "Ethereum - December 2026"
+msgstr "Ethereum - diciembre de 2026"
+
 #: src/components/collections/CollectionFolds.tsx:46
 msgid "Ethereum - January 2026"
 msgstr "Ethereum - enero de 2026"
@@ -146,9 +155,9 @@ msgstr "Ethereum - noviembre de 2025"
 msgid "Ethereum - September 2025"
 msgstr "Ethereum - septiembre de 2025"
 
-#: src/app/[lang]/page.tsx:83
-#: src/app/[lang]/selection/page.tsx:90
-#: src/app/[lang]/series/page.tsx:112
+#: src/app/[lang]/page.tsx:84
+#: src/app/[lang]/selection/page.tsx:110
+#: src/app/[lang]/series/page.tsx:114
 msgid "Hi, I'm Kirill Ateev, an artist working with code."
 msgstr "Hola, soy Kirill Ateev, un artista que trabaja con código."
 
@@ -156,6 +165,7 @@ msgstr "Hola, soy Kirill Ateev, un artista que trabaja con código."
 #: src/components/collections/CollectionCity.tsx:47
 #: src/components/collections/CollectionCocktailStraws.tsx:47
 #: src/components/collections/CollectionCrosswalk.tsx:46
+#: src/components/collections/CollectionDirectory.tsx:57
 #: src/components/collections/CollectionFolds.tsx:59
 #: src/components/collections/CollectionFrames.tsx:47
 #: src/components/collections/CollectionLanes.tsx:46
@@ -190,21 +200,21 @@ msgstr "Polygon - febrero de 2023"
 msgid "Recent Community Work"
 msgstr "Trabajo reciente de la comunidad"
 
-#: src/app/[lang]/page.tsx:80
-#: src/app/[lang]/selection/page.tsx:87
-#: src/app/[lang]/series/page.tsx:109
+#: src/app/[lang]/page.tsx:81
+#: src/app/[lang]/selection/page.tsx:107
+#: src/app/[lang]/series/page.tsx:111
 msgid "Recent Work"
 msgstr "Trabajo reciente"
 
-#: src/app/[lang]/page.tsx:98
-#: src/app/[lang]/selection/page.tsx:105
-#: src/app/[lang]/series/page.tsx:127
+#: src/app/[lang]/page.tsx:99
+#: src/app/[lang]/selection/page.tsx:125
+#: src/app/[lang]/series/page.tsx:129
 msgid "Selection"
 msgstr "Selección"
 
-#: src/app/[lang]/page.tsx:92
-#: src/app/[lang]/selection/page.tsx:99
-#: src/app/[lang]/series/page.tsx:121
+#: src/app/[lang]/page.tsx:93
+#: src/app/[lang]/selection/page.tsx:119
+#: src/app/[lang]/series/page.tsx:123
 msgid "Series"
 msgstr "Series"
 
@@ -217,6 +227,7 @@ msgstr "Algunos mensajes para ti"
 #: src/components/collections/CollectionCity.tsx:61
 #: src/components/collections/CollectionCocktailStraws.tsx:61
 #: src/components/collections/CollectionCrosswalk.tsx:60
+#: src/components/collections/CollectionDirectory.tsx:71
 #: src/components/collections/CollectionFolds.tsx:73
 #: src/components/collections/CollectionFrames.tsx:61
 #: src/components/collections/CollectionLanes.tsx:60

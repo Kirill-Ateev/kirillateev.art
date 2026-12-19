@@ -5,6 +5,21 @@
     <loc>https://kirillateev.art/sitemap-pages.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://kirillateev.art/sitemap-directory-en.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://kirillateev.art/sitemap-directory-ru.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://kirillateev.art/sitemap-directory-zh.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://kirillateev.art/sitemap-directory-hi.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://kirillateev.art/sitemap-directory-es.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://kirillateev.art/sitemap-selection-en.xml</loc>
   </sitemap>
   <sitemap>

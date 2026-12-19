@@ -3,6 +3,7 @@ import CollectionBlinds from '@/components/collections/CollectionBlinds';
 import CollectionCity from '@/components/collections/CollectionCity';
 import CollectionCocktailStraws from '@/components/collections/CollectionCocktailStraws';
 import CollectionCrosswalk from '@/components/collections/CollectionCrosswalk';
+import CollectionDirectory from '@/components/collections/CollectionDirectory';
 import CollectionFolds from '@/components/collections/CollectionFolds';
 import CollectionFrames from '@/components/collections/CollectionFrames';
 import CollectionWindow from '@/components/collections/CollectionWindow';
@@ -25,11 +26,11 @@ const pageTitles: Record<string, string> = {
 };
 
 const pageDescriptions: Record<string, string> = {
-  en: 'All series and collections of generative art by Kirill Ateev: Folds, Frames, City, Blinds, Window, Crosswalk, Lanes and more. Kinetic minimalism (kinimalism) on Ethereum.',
-  ru: 'Все серии и коллекции генеративного искусства Кирилла Атеева: Folds, Frames, City, Blinds, Window, Crosswalk, Lanes и другие. Кинетический минимализм (кинимализм) на Ethereum.',
-  zh: '基里尔·阿特耶夫生成艺术的全部系列与收藏：Folds、Frames、City、Blinds、Window、Crosswalk、Lanes 等。以太坊上的动感极简主义（kinimalism）。',
-  hi: 'किरिल अतीव की जनरेटिव कला की सभी श्रृंखलाएँ और संग्रह: Folds, Frames, City, Blinds, Window, Crosswalk, Lanes और अन्य। Ethereum पर गतिज न्यूनतमवाद (किनिमलिज़्म)।',
-  es: 'Todas las series y colecciones de arte generativo de Kirill Ateev: Folds, Frames, City, Blinds, Window, Crosswalk, Lanes y más. Minimalismo cinético (kinimalismo) en Ethereum.',
+  en: 'All series and collections of generative art by Kirill Ateev: Directory, Folds, Frames, City, Blinds, Window, Crosswalk, Lanes and more. Kinetic minimalism (kinimalism) on Ethereum.',
+  ru: 'Все серии и коллекции генеративного искусства Кирилла Атеева: Directory, Folds, Frames, City, Blinds, Window, Crosswalk, Lanes и другие. Кинетический минимализм (кинимализм) на Ethereum.',
+  zh: '基里尔·阿特耶夫生成艺术的全部系列与收藏：Directory、Folds、Frames、City、Blinds、Window、Crosswalk、Lanes 等。以太坊上的动感极简主义（kinimalism）。',
+  hi: 'किरिल अतीव की जनरेटिव कला की सभी श्रृंखलाएँ और संग्रह: Directory, Folds, Frames, City, Blinds, Window, Crosswalk, Lanes और अन्य। Ethereum पर गतिज न्यूनतमवाद (किनिमलिज़्म)।',
+  es: 'Todas las series y colecciones de arte generativo de Kirill Ateev: Directory, Folds, Frames, City, Blinds, Window, Crosswalk, Lanes y más. Minimalismo cinético (kinimalismo) en Ethereum.',
 };
 
 function pageTitle(lang: string) {
@@ -79,16 +80,17 @@ const seriesJsonLd = {
   '@type': 'ItemList',
   name: 'Series',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Selection', url: `${SITE}/en/view/selection` },
-    { '@type': 'ListItem', position: 2, name: 'Folds', url: `${SITE}/en/view/folds` },
-    { '@type': 'ListItem', position: 3, name: 'Frames', url: `${SITE}/en/view/frames` },
-    { '@type': 'ListItem', position: 4, name: 'City', url: `${SITE}/en/view/city` },
-    { '@type': 'ListItem', position: 5, name: 'Blinds', url: `${SITE}/en/view/blinds` },
-    { '@type': 'ListItem', position: 6, name: 'Cocktail straws', url: `${SITE}/en/view/cocktail-straws` },
-    { '@type': 'ListItem', position: 7, name: 'Window', url: `${SITE}/en/view/window` },
-    { '@type': 'ListItem', position: 8, name: 'Crosswalk', url: `${SITE}/en/view/crosswalk` },
-    { '@type': 'ListItem', position: 9, name: 'Lanes', url: `${SITE}/en/view/lanes` },
-    { '@type': 'ListItem', position: 10, name: 'Attentionless', url: `${SITE}/en/view/attentionless` },
+    { '@type': 'ListItem', position: 1, name: 'Directory', url: `${SITE}/en/view/directory` },
+    { '@type': 'ListItem', position: 2, name: 'Selection', url: `${SITE}/en/view/selection` },
+    { '@type': 'ListItem', position: 3, name: 'Folds', url: `${SITE}/en/view/folds` },
+    { '@type': 'ListItem', position: 4, name: 'Frames', url: `${SITE}/en/view/frames` },
+    { '@type': 'ListItem', position: 5, name: 'City', url: `${SITE}/en/view/city` },
+    { '@type': 'ListItem', position: 6, name: 'Blinds', url: `${SITE}/en/view/blinds` },
+    { '@type': 'ListItem', position: 7, name: 'Cocktail straws', url: `${SITE}/en/view/cocktail-straws` },
+    { '@type': 'ListItem', position: 8, name: 'Window', url: `${SITE}/en/view/window` },
+    { '@type': 'ListItem', position: 9, name: 'Crosswalk', url: `${SITE}/en/view/crosswalk` },
+    { '@type': 'ListItem', position: 10, name: 'Lanes', url: `${SITE}/en/view/lanes` },
+    { '@type': 'ListItem', position: 11, name: 'Attentionless', url: `${SITE}/en/view/attentionless` },
   ],
 };
 
@@ -129,9 +131,12 @@ export default withLinguiPage(async function Home(props) {
           </div>
         </section>
 
+        <CollectionDirectory />
         <CollectionFolds />
         <CollectionFrames />
-        <CollectionCity />
+        <LazyHydrate placeholderHeight="508px">
+          <CollectionCity />
+        </LazyHydrate>
         <LazyHydrate placeholderHeight="508px">
           <CollectionBlinds />
         </LazyHydrate>

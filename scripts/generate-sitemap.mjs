@@ -9,6 +9,7 @@ const SITE = 'https://kirillateev.art';
 const LOCALES = ['en', 'ru', 'zh', 'hi', 'es'];
 
 const COLLECTIONS = {
+  directory: { name: 'Directory', minIndex: 1, maxIndex: 512 },
   selection: { name: 'Selection', minIndex: 1, maxIndex: 4 },
   folds: { name: 'Folds', minIndex: 1, maxIndex: 512 },
   frames: { name: 'Frames', minIndex: 1, maxIndex: 512 },
