@@ -15,17 +15,18 @@
 
 | Layer           | Technology                                 | Version  |
 | --------------- | ------------------------------------------ | -------- |
-| Framework       | Next.js (App Router)                       | 15.4.10  |
-| Language        | TypeScript                                 | ^5       |
-| Runtime         | React                                      | ^18      |
+| Framework       | Next.js (App Router)                       | 16.5.3   |
+| Language        | TypeScript                                 | ^5.9.3   |
+| Runtime         | React                                      | ^19.3.1  |
 | Package manager | Yarn                                       | lockfile |
-| i18n            | `@lingui` (macro-based)                    | ^5.4.1   |
+| i18n            | `@lingui` (macro-based)                    | ^5.9.5   |
+| SWC plugin      | `@lingui/swc-plugin`                       | 6.8.0    |
 | Carousel        | `embla-carousel-react`                     | ^8.5.2   |
 | Blockchain      | `viem`                                     | ^2.54.0  |
-| Analytics       | Google Tag Manager (`@next/third-parties`) | ^15.4.7  |
+| Analytics       | Google Tag Manager (`@next/third-parties`) | ^16.5.3  |
 | SVG imports     | `@svgr/webpack`                            | ^8.1.0   |
 | Polyfills       | `core-js`                                  | ^3.47.0  |
-| Linting         | ESLint (`next/core-web-vitals`)            | ^8       |
+| Linting         | ESLint (`eslint-config-next` flat config)  | ^9.39.5  |
 | Sitemap         | Script-generated (Node.js)                 | —        |
 | Deployment      | GitHub Actions → GitHub Pages              |          |
 
@@ -33,8 +34,9 @@
 
 - **`output: 'export'`** in `next.config.mjs` → fully static site, zero Node.js server
 - **`images.unoptimized: true`** → required for static export
-- **SWC plugin:** `@lingui/swc-plugin` for compile-time i18n macro transformation
-- **Webpack:** custom rules for `.po` (Lingui loader) and `.svg` (SVGR)
+- **SWC plugin:** `@lingui/swc-plugin` 6.8.0 (with `useLinguiV5IdGeneration: true`) for compile-time i18n macro transformation
+- **Turbopack (default):** custom rules for `.po` (`@lingui/loader`) and `.svg` (`@svgr/webpack`)
+- **Runtime requirement:** Node.js >= 20.9 (CI uses Node 24)
 
 ---
 
@@ -44,7 +46,7 @@
 yarn dev           # Development server on :3000
 yarn build         # Generate sitemap + static export to ./out
 yarn start         # Serve production build
-yarn lint          # ESLint (next lint)
+yarn lint          # ESLint (flat config)
 yarn extract       # Extract i18n keys from code → .po files
 yarn compile       # Compile .po → .js message catalogs
 yarn sitemap       # Generate public/sitemap.xml from config data
@@ -361,3 +363,21 @@ yarn build     # Next.js build picks up compiled catalogs
 ## Tools
 
 1. **context7** — When you need to search docs, use `context7` tools.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

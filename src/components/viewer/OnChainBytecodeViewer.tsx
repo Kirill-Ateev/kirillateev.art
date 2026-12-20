@@ -33,10 +33,7 @@ export const OnChainBytecodeViewer: React.FC<{
   const [fallback, setFallback] = useState<boolean>(false);
 
   useEffect(() => {
-    if (!isLoading) {
-      setLoadingDots('');
-      return;
-    }
+    if (!isLoading) return;
 
     const interval = setInterval(() => {
       setLoadingDots((prev) => (prev.length >= 3 ? '' : prev + '.'));
@@ -49,6 +46,8 @@ export const OnChainBytecodeViewer: React.FC<{
     let cancelled = false;
 
     const fetchMetadata = async () => {
+      setMetadata(null);
+      setLoadingDots('');
       setIsLoading(true);
 
       try {
@@ -100,7 +99,6 @@ export const OnChainBytecodeViewer: React.FC<{
       }
     };
 
-    setMetadata(null);
     fetchMetadata();
 
     return () => {
@@ -117,7 +115,13 @@ export const OnChainBytecodeViewer: React.FC<{
     router.push(
       `${pathname.substring(0, pathname.lastIndexOf('/'))}${baseRoute}/${randomIndex.toString()}`,
     );
-  }, [collectionMetadata.minIndex, collectionMetadata.maxIndex]);
+  }, [
+    baseRoute,
+    collectionMetadata.minIndex,
+    collectionMetadata.maxIndex,
+    pathname,
+    router,
+  ]);
 
   if (fallback) {
     return (

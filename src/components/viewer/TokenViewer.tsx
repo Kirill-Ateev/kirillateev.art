@@ -60,6 +60,7 @@ export const TokenViewer: React.FC<{
       });
 
     const fetchData = async () => {
+      setMetadata(null);
       while (!cancelled) {
         setIsLoading(true);
         try {
@@ -104,7 +105,7 @@ export const TokenViewer: React.FC<{
             setIsLoading(false);
           }
           return; // success – exit retry loop
-        } catch (err) {
+        } catch {
           // Silently ignore the error and retry after a 100 ms delay
           if (!cancelled) {
             await delay(100);
@@ -113,8 +114,6 @@ export const TokenViewer: React.FC<{
       }
     };
 
-    // Reset metadata and start fetching
-    setMetadata(null);
     fetchData();
 
     return () => {
@@ -132,7 +131,13 @@ export const TokenViewer: React.FC<{
     router.push(
       `${pathname.substring(0, pathname.lastIndexOf('/'))}${baseRoute}/${randomIndex.toString()}`,
     );
-  }, [collectionMetadata.minIndex, collectionMetadata.maxIndex]);
+  }, [
+    baseRoute,
+    collectionMetadata.minIndex,
+    collectionMetadata.maxIndex,
+    pathname,
+    router,
+  ]);
 
   return (
     <div

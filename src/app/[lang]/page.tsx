@@ -101,7 +101,7 @@ export default withLinguiPage(async function Home(props) {
           </div>
         </section>
 
-        <CollectionDirectory priority fetchPriority="high" />
+        <CollectionDirectory preload fetchPriority="high" />
         <CollectionFolds />
         <CollectionFrames />
         <LazyHydrate placeholderHeight="508px">

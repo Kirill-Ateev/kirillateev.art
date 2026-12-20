@@ -13,14 +13,14 @@ import styles from './styles.module.css';
 type CollectionProps = {
   loading?: 'eager' | 'lazy';
   decoding?: 'auto' | 'sync' | 'async';
-  priority?: boolean;
+  preload?: boolean;
   fetchPriority?: 'high' | 'low' | 'auto' | undefined;
 };
 
 export default function CollectionFolds({
   loading,
   decoding,
-  priority,
+  preload,
   fetchPriority,
 }: CollectionProps) {
   const { i18n } = useLingui();
@@ -94,7 +94,7 @@ export default function CollectionFolds({
                 height={512}
                 loading={loading}
                 decoding={decoding}
-                priority={priority}
+                preload={preload}
                 fetchPriority={fetchPriority}
               />
               <Link

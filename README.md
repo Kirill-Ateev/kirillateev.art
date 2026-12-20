@@ -12,15 +12,15 @@ Multilingual (EN / RU) static site built with Next.js and deployed to GitHub Pag
 
 | Layer           | Technology                    |
 | --------------- | ----------------------------- |
-| Framework       | Next.js 15 (App Router)       |
+| Framework       | Next.js 16 (App Router)       |
 | Language        | TypeScript                    |
-| Runtime         | React 18                      |
+| Runtime         | React 19                      |
 | Package manager | Yarn                          |
 | i18n            | Lingui v5 (macro-based)       |
 | Carousel        | embla-carousel-react          |
 | Blockchain      | Viem                          |
 | Analytics       | Google Tag Manager            |
-| SVG imports     | @svgr/webpack                 |
+| SVG imports     | @svgr/webpack (Turbopack)     |
 | Deployment      | GitHub Actions → GitHub Pages |
 
 ## Quick Start
@@ -87,7 +87,7 @@ yarn extract && yarn compile && yarn build
 
 ### Static Site Generation
 
-- `output: 'export'` — fully static site, zero Node.js server
+- `output: 'export'` — fully static site, zero Node.js server (Next.js 16 uses Turbopack by default)
 - `generateStaticParams()` pre-renders all `[lang]` × `[collection]` × `[tokenId]` combinations at build time
 - Server components for layouts, pages, meta tags, JSON-LD
 - Client components for carousels, NFT viewer, language switcher

@@ -1,5 +1,5 @@
 'use client';
 
 if (typeof window !== 'undefined') {
-  require('core-js/stable');
+  void import('core-js/stable');
 }

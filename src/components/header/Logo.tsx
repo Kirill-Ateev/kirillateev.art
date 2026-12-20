@@ -16,7 +16,10 @@ export default function Logo() {
   // Рандомный цвет применяется только на клиенте после гидрации,
   // поэтому SSR и первый клиентский рендер совпадают (оба чёрные)
   useEffect(() => {
-    setColor(generateRandomColor());
+    const frame = requestAnimationFrame(() => {
+      setColor(generateRandomColor());
+    });
+    return () => cancelAnimationFrame(frame);
   }, [generateRandomColor]);
 
   const handleHover = () => {
